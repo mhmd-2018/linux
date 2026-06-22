@@ -1,0 +1,11 @@
+# save name of big files in /var/log
+syslog.1
+syslog
+dpkg.log.1
+kern.log.1
+kern.log
+dmesg
+dmesg.0
+bootstrap.log
+cloud-init.log
+boot.log.3

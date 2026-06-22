@@ -1,0 +1,6 @@
+# saving 3top & 2tail lines if group
+gnome-initial-setup:x:985:
+mamad:x:1000:
+root:x:0:
+daemon:x:1:
+bin:x:2:
